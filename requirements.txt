@@ -1,0 +1,7 @@
+torch==2.2.2
+sentence-transformers>=2.2,<3
+numpy<2
+discord.py>=2.3,<3
+python-dotenv>=1.0
+fastapi>=0.110
+uvicorn>=0.27
